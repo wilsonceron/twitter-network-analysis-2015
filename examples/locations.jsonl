@@ -1,0 +1,3 @@
+{"status":"OK","results":[{"geometry":{"location":{"lat":0,"lng":0}}}]}
+{"status":"OK","results":[{"geometry":{"location":{"lat":30,"lng":45}}}]}
+{"status":"OK","results":[{"geometry":{"location":{"lat":-30,"lng":-45}}}]}
