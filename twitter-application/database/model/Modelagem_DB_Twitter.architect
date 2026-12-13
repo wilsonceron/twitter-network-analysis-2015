@@ -1,0 +1,550 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<architect-project version="1.0" appversion="1.0.6">
+ <project-name>Modelagem_DB_Twitter</project-name>
+ <print-settings numCopies="1" zoom="1.0" pageNumbersPrinted="true" orientation="1" paperWidth="612.0" paperHeight="792.0" leftBorder="50.0" rightBorder="50.0" topBorder="50.0" bottomBorder="50.0" />
+ <project-data-sources>
+  <data-source id="DS0">
+   <property key="Logical" value="twitter-research-local" />
+   <property key="Connection Type" value="PostgreSQL" />
+   <property key="JDBC URL" value="jdbc:postgresql://localhost:5432/twitter_research" />
+   <property key="UID" value="" />
+   <property key="PWD" value="" />
+   <property key="ca.sqlpower.architect.etl.kettle.database" value="" />
+   <property key="ca.sqlpower.architect.etl.kettle.port" value="" />
+   <property key="ca.sqlpower.architect.etl.kettle.hostname" value="" />
+   <property key="ca.sqlpower.architect.etl.kettle.repos.login" value="" />
+   <property key="ca.sqlpower.architect.etl.kettle.repos.password" value="" />
+  </data-source>
+  <data-source id="DS2">
+   <property key="Connection Type" value="PostgreSQL" />
+   <property key="Logical" value="twitter-research-local" />
+   <property key="JDBC URL" value="jdbc:postgresql://localhost:5432/twitter_research" />
+   <property key="UID" value="" />
+   <property key="PWD" value="" />
+   <property key="ca.sqlpower.architect.etl.kettle.database" value="" />
+   <property key="ca.sqlpower.architect.etl.kettle.port" value="" />
+   <property key="ca.sqlpower.architect.etl.kettle.hostname" value="" />
+   <property key="ca.sqlpower.architect.etl.kettle.repos.login" value="" />
+   <property key="ca.sqlpower.architect.etl.kettle.repos.password" value="" />
+  </data-source>
+  <data-source id="DS4">
+   <property key="Connection Type" value="PostgreSQL" />
+   <property key="Logical" value="twitter-research-local" />
+   <property key="JDBC URL" value="jdbc:postgresql://localhost:5432/twitter_research" />
+   <property key="UID" value="" />
+   <property key="PWD" value="" />
+   <property key="ca.sqlpower.architect.etl.kettle.database" value="" />
+   <property key="ca.sqlpower.architect.etl.kettle.port" value="" />
+   <property key="ca.sqlpower.architect.etl.kettle.hostname" value="" />
+   <property key="ca.sqlpower.architect.etl.kettle.repos.login" value="" />
+   <property key="ca.sqlpower.architect.etl.kettle.repos.password" value="" />
+  </data-source>
+  <data-source id="DS0">
+   <property key="Connection Type" value="PostgreSQL" />
+   <property key="Logical" value="twitter-research-local" />
+   <property key="JDBC URL" value="jdbc:postgresql://localhost:5432/twitter_research" />
+   <property key="UID" value="" />
+   <property key="PWD" value="" />
+   <property key="ca.sqlpower.architect.etl.kettle.database" value="" />
+   <property key="ca.sqlpower.architect.etl.kettle.port" value="" />
+   <property key="ca.sqlpower.architect.etl.kettle.hostname" value="" />
+   <property key="ca.sqlpower.architect.etl.kettle.repos.login" value="" />
+   <property key="ca.sqlpower.architect.etl.kettle.repos.password" value="" />
+  </data-source>
+ </project-data-sources>
+ <source-databases>
+  <database id="DB0" populated="true" UUID="dd5d2184-a127-4847-97c2-8a22a9aba68f" dbcs-ref="DS2" name="PlayPen Database" physicalName="twitter_research">
+   <catalog id="CAT1" populated="false" UUID="ee746d7a-1dbe-475e-b584-1fbfc09adbb4" name="twitter" nativeTerm="database" physicalName="twitter">
+   </catalog>
+   <relationships>
+   </relationships>
+  </database>
+  <database id="DB2" populated="true" UUID="aacc820c-3cb0-4046-afa6-9364675e73b8" dbcs-ref="DS4" name="unifesp-atualidades" physicalName="unifesp-atualidades">
+   <catalog id="CAT3" populated="false" UUID="a3bb97f1-0b8e-4725-bb55-129283ab6024" name="atualidades" nativeTerm="database" physicalName="atualidades">
+   </catalog>
+   <relationships>
+   </relationships>
+  </database>
+  <database id="DB4" populated="true" UUID="7243a4de-742a-424b-ae5b-e8547c9030f5" dbcs-ref="DS0" name="unifesp-twitter" physicalName="unifesp-twitter">
+   <catalog id="CAT5" populated="false" UUID="7a5b5637-3f19-4a35-9ad2-4e2dc3e46ef9" name="twitter" nativeTerm="database" physicalName="twitter">
+   </catalog>
+   <relationships>
+   </relationships>
+  </database>
+ </source-databases>
+ <target-database id="ppdb" dbcs-ref="DS0">
+  <table id="TAB7" populated="true" UUID="8e65fe90-72e6-465a-807d-42b8ef146c56" name="profiles" objectType="TABLE" physicalName="profiles">
+   <remarks>Contem o perfil dos usuários</remarks>
+   <folder id="FOLTAB71" populated="true" name="Columns" physicalName="Columns" type="1">
+    <column id="COL8" populated="true" UUID="6ce6b2ac-ae30-437c-95c6-9ba284537760" autoIncrement="false" autoIncrementSequenceName="profiles_user_id_seq" defaultValue="" name="user_id" nullable="0" physicalName="user_id" precision="0" primaryKeySeq="0" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="-5" userDefinedTypeUUID="433cc8af-284d-4abb-8ef7-08ebcb34dbf1">
+     <remarks />
+    </column>
+    <column id="COL9" populated="true" UUID="31012137-eb95-4759-98c1-c399ac1e38c9" autoIncrement="false" autoIncrementSequenceName="searchs_search_id_seq" defaultValue="" name="search_id" nullable="0" physicalName="search_id" precision="0" primaryKeySeq="1" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="4" userDefinedTypeUUID="63b011c7-c81f-4c75-8271-632b3c87f727">
+     <remarks />
+    </column>
+    <column id="COL10" populated="true" UUID="decd0857-b570-438b-a030-68eb19a4622b" autoIncrement="true" autoIncrementSequenceName="profiles_profile_id_seq" defaultValue="" name="profile_id" nullable="0" physicalName="profile_id" precision="0" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="4" userDefinedTypeUUID="63b011c7-c81f-4c75-8271-632b3c87f727">
+     <remarks />
+    </column>
+    <column id="COL11" populated="true" UUID="9d6e20ed-d388-46d7-9bd7-8426c4cf4293" autoIncrement="false" autoIncrementSequenceName="profiles_valid_seq" defaultValue="" name="valid" nullable="0" physicalName="valid" precision="0" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="16" userDefinedTypeUUID="a26374aa-3026-4bb8-b564-eb2e186dfa5d">
+     <remarks />
+    </column>
+    <column id="COL12" populated="true" UUID="ad342e15-b89d-4985-b00a-52526c2d7afa" autoIncrement="false" autoIncrementSequenceName="profiles_name_seq" defaultValue="" name="name" nullable="1" physicalName="name" precision="0" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="12" userDefinedTypeUUID="831ac2d4-0e65-47ec-a0b7-62b7f6b8760a">
+     <remarks />
+    </column>
+    <column id="COL13" populated="true" UUID="4f2f8415-4ce4-4a42-98d7-18ee89b054a0" autoIncrement="false" autoIncrementSequenceName="profiles_screen_name_seq" defaultValue="" name="screen_name" nullable="1" physicalName="screen_name" precision="0" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="12" userDefinedTypeUUID="831ac2d4-0e65-47ec-a0b7-62b7f6b8760a">
+     <remarks />
+    </column>
+    <column id="COL14" populated="true" UUID="60c9fdec-d8c9-4051-85cc-a84e64a8999f" autoIncrement="false" autoIncrementSequenceName="profiles_location_seq" defaultValue="" name="location" nullable="1" physicalName="location" precision="0" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="12" userDefinedTypeUUID="831ac2d4-0e65-47ec-a0b7-62b7f6b8760a">
+     <remarks />
+    </column>
+    <column id="COL15" populated="true" UUID="58ee53e1-b223-46de-8094-663f5cc868e1" autoIncrement="false" autoIncrementSequenceName="profiles_url_seq" defaultValue="" name="url" nullable="1" physicalName="url" precision="0" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="12" userDefinedTypeUUID="831ac2d4-0e65-47ec-a0b7-62b7f6b8760a">
+     <remarks />
+    </column>
+    <column id="COL16" populated="true" UUID="1fc2b665-18b8-428a-a38d-a217d2847ca4" autoIncrement="false" autoIncrementSequenceName="profiles_description_seq" defaultValue="" name="description" nullable="1" physicalName="description" precision="0" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="12" userDefinedTypeUUID="831ac2d4-0e65-47ec-a0b7-62b7f6b8760a">
+     <remarks />
+    </column>
+    <column id="COL17" populated="true" UUID="97789adb-d68f-4a04-a25a-0314ee61d42b" autoIncrement="false" autoIncrementSequenceName="profiles_protected_seq" defaultValue="" name="protected" nullable="1" physicalName="protected" precision="0" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="16" userDefinedTypeUUID="a26374aa-3026-4bb8-b564-eb2e186dfa5d">
+     <remarks />
+    </column>
+    <column id="COL18" populated="true" UUID="59fbc07b-48bf-45fc-9848-2946024468e1" autoIncrement="false" autoIncrementSequenceName="profiles_followers_count_seq" defaultValue="" name="followers_count" nullable="1" physicalName="followers_count" precision="0" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="4" userDefinedTypeUUID="63b011c7-c81f-4c75-8271-632b3c87f727">
+     <remarks />
+    </column>
+    <column id="COL19" populated="true" UUID="4b7825c9-a67f-4acb-94eb-4ce14999b101" autoIncrement="false" autoIncrementSequenceName="profiles_friends_count_seq" defaultValue="" name="friends_count" nullable="1" physicalName="friends_count" precision="0" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="4" userDefinedTypeUUID="63b011c7-c81f-4c75-8271-632b3c87f727">
+     <remarks />
+    </column>
+    <column id="COL20" populated="true" UUID="0ba7c916-affa-41ab-b39f-0eb6b0b1baef" autoIncrement="false" autoIncrementSequenceName="profiles_listed_count_seq" defaultValue="" name="listed_count" nullable="1" physicalName="listed_count" precision="0" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="4" userDefinedTypeUUID="63b011c7-c81f-4c75-8271-632b3c87f727">
+     <remarks />
+    </column>
+    <column id="COL21" populated="true" UUID="b9570479-2d53-4ece-92fc-395e416447f4" autoIncrement="false" autoIncrementSequenceName="profiles_created_at_seq" defaultValue="" name="created_at" nullable="1" physicalName="created_at" precision="0" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="93" userDefinedTypeUUID="6497d8de-0e00-40d6-a42e-e2adca83be64">
+     <remarks />
+    </column>
+    <column id="COL22" populated="true" UUID="f184c882-17aa-4bcc-af6b-1851ec20388c" autoIncrement="false" autoIncrementSequenceName="profiles_favourites_count_seq" defaultValue="" name="favourites_count" nullable="1" physicalName="favourites_count" precision="0" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="4" userDefinedTypeUUID="63b011c7-c81f-4c75-8271-632b3c87f727">
+     <remarks />
+    </column>
+    <column id="COL23" populated="true" UUID="a13032b5-60af-4415-a002-625950bde6e4" autoIncrement="false" autoIncrementSequenceName="profiles_utc_offset_seq" defaultValue="" name="utc_offset" nullable="1" physicalName="utc_offset" precision="0" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="4" userDefinedTypeUUID="63b011c7-c81f-4c75-8271-632b3c87f727">
+     <remarks />
+    </column>
+    <column id="COL24" populated="true" UUID="2f3dd125-5424-4feb-b0f8-0445712ae023" autoIncrement="false" autoIncrementSequenceName="profiles_time_zone_seq" defaultValue="" name="time_zone" nullable="1" physicalName="time_zone" precision="0" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="12" userDefinedTypeUUID="831ac2d4-0e65-47ec-a0b7-62b7f6b8760a">
+     <remarks />
+    </column>
+    <column id="COL25" populated="true" UUID="79121021-5c6d-4ab9-bb2f-db658d61182f" autoIncrement="false" autoIncrementSequenceName="profiles_geo_enabled_seq" defaultValue="" name="geo_enabled" nullable="1" physicalName="geo_enabled" precision="0" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="16" userDefinedTypeUUID="a26374aa-3026-4bb8-b564-eb2e186dfa5d">
+     <remarks />
+    </column>
+    <column id="COL26" populated="true" UUID="e9fe6aea-ee68-4ec0-81e5-b49b472cc5c8" autoIncrement="false" autoIncrementSequenceName="profiles_verified_seq" defaultValue="" name="verified" nullable="1" physicalName="verified" precision="0" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="16" userDefinedTypeUUID="a26374aa-3026-4bb8-b564-eb2e186dfa5d">
+     <remarks />
+    </column>
+    <column id="COL27" populated="true" UUID="94f81e10-f83b-4cd0-8b66-36d918d627da" autoIncrement="false" autoIncrementSequenceName="profiles_statuses_count_seq" defaultValue="" name="statuses_count" nullable="1" physicalName="statuses_count" precision="0" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="4" userDefinedTypeUUID="63b011c7-c81f-4c75-8271-632b3c87f727">
+     <remarks />
+    </column>
+    <column id="COL28" populated="true" UUID="5add579c-c02a-4590-9f55-69a068b90b76" autoIncrement="false" autoIncrementSequenceName="profiles_lang_seq" defaultValue="" name="lang" nullable="1" physicalName="lang" precision="0" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="12" userDefinedTypeUUID="831ac2d4-0e65-47ec-a0b7-62b7f6b8760a">
+     <remarks />
+    </column>
+    <column id="COL29" populated="true" UUID="29122655-4294-4158-9e51-c51127a1e359" autoIncrement="false" autoIncrementSequenceName="profiles_contributors_enabled_seq" defaultValue="" name="contributors_enabled" nullable="1" physicalName="contributors_enabled" precision="0" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="16" userDefinedTypeUUID="a26374aa-3026-4bb8-b564-eb2e186dfa5d">
+     <remarks />
+    </column>
+    <column id="COL30" populated="true" UUID="e780d19d-bf05-4061-b4e8-10890931de27" autoIncrement="false" autoIncrementSequenceName="profiles_is_translator_seq" defaultValue="" name="is_translator" nullable="1" physicalName="is_translator" precision="0" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="16" userDefinedTypeUUID="a26374aa-3026-4bb8-b564-eb2e186dfa5d">
+     <remarks />
+    </column>
+    <column id="COL31" populated="true" UUID="889f727c-d8fb-42d5-8888-6b97923b3495" autoIncrement="false" autoIncrementSequenceName="profiles_profile_image_url_seq" defaultValue="" name="profile_image_url" nullable="1" physicalName="profile_image_url" precision="0" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="12" userDefinedTypeUUID="831ac2d4-0e65-47ec-a0b7-62b7f6b8760a">
+     <remarks />
+    </column>
+    <column id="COL32" populated="true" UUID="8236db5e-7a71-4f81-a42b-7c9ea44a9594" autoIncrement="false" autoIncrementSequenceName="profiles_ratio_seq" defaultValue="" name="ratio" nullable="1" physicalName="ratio" precision="0" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="6" userDefinedTypeUUID="7e55bcd0-7606-4153-b749-9c397f12c4d8">
+     <remarks />
+    </column>
+    <column id="COL33" populated="true" UUID="fc36e5ce-5f84-4e97-9d45-b8e82c323822" autoIncrement="false" autoIncrementSequenceName="profiles_status_created_at_seq" defaultValue="" name="status_created_at" nullable="1" physicalName="status_created_at" precision="0" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="93" userDefinedTypeUUID="6497d8de-0e00-40d6-a42e-e2adca83be64">
+     <remarks />
+    </column>
+    <column id="COL34" populated="true" UUID="46824139-df6a-45b3-9dc7-00c03e9b81b1" autoIncrement="false" autoIncrementSequenceName="profiles_status_text_seq" defaultValue="" name="status_text" nullable="1" physicalName="status_text" precision="0" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="12" userDefinedTypeUUID="831ac2d4-0e65-47ec-a0b7-62b7f6b8760a">
+     <remarks />
+    </column>
+    <column id="COL35" populated="true" UUID="378e67c4-3ef3-43f4-bde7-d5de33d2926c" autoIncrement="false" autoIncrementSequenceName="profiles_status_retweet_count_seq" defaultValue="" name="status_retweet_count" nullable="1" physicalName="status_retweet_count" precision="0" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="4" userDefinedTypeUUID="63b011c7-c81f-4c75-8271-632b3c87f727">
+     <remarks />
+    </column>
+    <column id="COL36" populated="true" UUID="cc97c236-4a7f-46be-a81b-e29ee09fa441" autoIncrement="false" autoIncrementSequenceName="profiles_overflow_seq" defaultValue="" name="overflow" nullable="1" physicalName="overflow" precision="0" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="16" userDefinedTypeUUID="a26374aa-3026-4bb8-b564-eb2e186dfa5d">
+     <remarks />
+    </column>
+    <column id="COL37" populated="true" UUID="ff80a664-d057-4615-80c9-c219a92be919" autoIncrement="false" autoIncrementSequenceName="profiles_friends_seq" defaultValue="" name="friends" nullable="1" physicalName="friends" precision="0" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="16" userDefinedTypeUUID="a26374aa-3026-4bb8-b564-eb2e186dfa5d">
+     <remarks />
+    </column>
+    <column id="COL38" populated="true" UUID="737e7ace-de8f-4e21-bb89-46a68c0a1d66" autoIncrement="false" autoIncrementSequenceName="profiles_followers_seq" defaultValue="" name="followers" nullable="1" physicalName="followers" precision="0" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="16" userDefinedTypeUUID="a26374aa-3026-4bb8-b564-eb2e186dfa5d">
+     <remarks />
+    </column>
+    </folder>
+    <folder id="FOLTAB73" populated="true" name="Exported Keys" physicalName="Exported Keys" type="3">
+    </folder>
+    <folder id="FOLTAB72" populated="true" name="Imported Keys" physicalName="Imported Keys" type="2">
+    </folder>
+    <folder id="FOLTAB74" populated="true" name="Indices" physicalName="Indices" type="4">
+    <index id="IDX39" populated="true" UUID="fbd14f77-aaef-416f-891c-15f99b11e04f" clustered="false" name="user_id,search_id" physicalName="user_id_search_id" primaryKeyIndex="true" unique="true">
+     <index-column id="IDC40" populated="true" UUID="78fb6267-ecdf-44f0-9805-9a181965b96e" ascendingOrDescending="UNSPECIFIED" column-ref="COL8" name="user_id" physicalName="user_id" />
+     <index-column id="IDC41" populated="true" UUID="b11cb4d1-865a-4b5c-a08f-a4c25a4e4c73" ascendingOrDescending="UNSPECIFIED" column-ref="COL9" name="search_id" physicalName="search_id" />
+    </index>
+   </folder>
+  </table>
+  <table id="TAB42" populated="true" UUID="88a8daa2-54a2-4ecf-aa6a-3468f965e770" name="friends" objectType="TABLE" physicalName="friends">
+   <remarks />
+   <folder id="FOLTAB421" populated="true" name="Columns" physicalName="Columns" type="1">
+    <column id="COL43" populated="true" UUID="2a6f36a5-e62d-44d9-861e-98a02a5aa90b" autoIncrement="true" autoIncrementSequenceName="friends_fr_id_seq" defaultValue="" name="fr_id" nullable="0" physicalName="fr_id" precision="0" primaryKeySeq="0" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="4" userDefinedTypeUUID="63b011c7-c81f-4c75-8271-632b3c87f727">
+     <remarks />
+    </column>
+    <column id="COL44" populated="true" UUID="9872393c-03a7-424c-b694-518d49e9e509" autoIncrement="false" autoIncrementSequenceName="profiles_user_id_seq_1" defaultValue="" name="user_id" nullable="0" physicalName="user_id" precision="0" primaryKeySeq="1" referenceCount="1" scale="0" source-column-ref="COL8" sourceDataTypeName="UserDefinedSQLType" type="-5" userDefinedTypeUUID="433cc8af-284d-4abb-8ef7-08ebcb34dbf1">
+     <remarks />
+    </column>
+    <column id="COL45" populated="true" UUID="87ec7509-59d5-4fa0-b0f6-9f2202adbe5e" autoIncrement="false" autoIncrementSequenceName="searchs_search_id_seq_1" defaultValue="" name="search_id" nullable="0" physicalName="search_id" precision="0" primaryKeySeq="2" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="4" userDefinedTypeUUID="63b011c7-c81f-4c75-8271-632b3c87f727">
+     <remarks />
+    </column>
+    <column id="COL46" populated="true" UUID="d73eb940-c2f5-4264-ab4b-6d1047db95a5" autoIncrement="false" autoIncrementSequenceName="friends_friend_id_seq" defaultValue="" name="friend_id" nullable="0" physicalName="friend_id" precision="0" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="-5" userDefinedTypeUUID="433cc8af-284d-4abb-8ef7-08ebcb34dbf1">
+     <remarks />
+    </column>
+    </folder>
+    <folder id="FOLTAB423" populated="true" name="Exported Keys" physicalName="Exported Keys" type="3">
+    </folder>
+    <folder id="FOLTAB422" populated="true" name="Imported Keys" physicalName="Imported Keys" type="2">
+    </folder>
+    <folder id="FOLTAB424" populated="true" name="Indices" physicalName="Indices" type="4">
+    <index id="IDX47" populated="true" UUID="fcbb4d42-40cb-4c75-8532-913fe54ae2d0" clustered="false" name="user_id,friend_id" physicalName="user_id_friend_id" primaryKeyIndex="true" unique="false">
+     <index-column id="IDC48" populated="true" UUID="7df0d0a9-5259-4498-b8ce-eea79bdba0d1" ascendingOrDescending="UNSPECIFIED" column-ref="COL43" name="fr_id" physicalName="fr_id" />
+     <index-column id="IDC49" populated="true" UUID="c7b45ab8-fe6f-4cf7-a384-be5435c31d34" ascendingOrDescending="UNSPECIFIED" column-ref="COL44" name="user_id" physicalName="user_id" />
+     <index-column id="IDC50" populated="true" UUID="959d4eae-e806-4f8d-899e-be869cabf3fc" ascendingOrDescending="UNSPECIFIED" column-ref="COL45" name="search_id" physicalName="search_id" />
+    </index>
+   </folder>
+  </table>
+  <table id="TAB51" populated="true" UUID="50c5c930-460a-4ff6-9f6b-4e762768882e" name="tweets" objectType="TABLE" physicalName="tweets">
+   <remarks />
+   <folder id="FOLTAB511" populated="true" name="Columns" physicalName="Columns" type="1">
+    <column id="COL52" populated="true" UUID="b914687f-dc94-41c3-94d9-a0cc6a8d95ab" autoIncrement="false" autoIncrementSequenceName="tweets_tweet_id_seq" defaultValue="" name="tweet_id" nullable="0" physicalName="tweet_id" precision="0" primaryKeySeq="0" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="-5" userDefinedTypeUUID="433cc8af-284d-4abb-8ef7-08ebcb34dbf1">
+     <remarks />
+    </column>
+    <column id="COL53" populated="true" UUID="d6f1ed8f-05c1-4e71-bacf-a637846efd11" autoIncrement="true" autoIncrementSequenceName="tweets_t_id_seq" defaultValue="" name="t_id" nullable="0" physicalName="t_id" precision="0" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="4" userDefinedTypeUUID="63b011c7-c81f-4c75-8271-632b3c87f727">
+     <remarks />
+    </column>
+    <column id="COL54" populated="true" UUID="fae5a070-baf8-4c58-83aa-d3bae8af3e9c" autoIncrement="false" autoIncrementSequenceName="searchs_search_id_seq_1_1_1" defaultValue="" name="search_id" nullable="0" physicalName="search_id" precision="0" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="4" userDefinedTypeUUID="63b011c7-c81f-4c75-8271-632b3c87f727">
+     <remarks />
+    </column>
+    <column id="COL55" populated="true" UUID="341728ff-c1ec-4290-ba14-bca508719dcf" autoIncrement="false" autoIncrementSequenceName="profiles_tuser_id_seq_1_1_1" defaultValue="" name="tuser_id" nullable="0" physicalName="tuser_id" precision="0" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="-5" userDefinedTypeUUID="433cc8af-284d-4abb-8ef7-08ebcb34dbf1">
+     <remarks />
+    </column>
+    <column id="COL56" populated="true" UUID="a132f497-0a1d-4ade-b714-b4db714bf2a8" autoIncrement="false" autoIncrementSequenceName="tweets_created_at_seq" defaultValue="" name="created_at" nullable="0" physicalName="created_at" precision="0" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="93" userDefinedTypeUUID="6497d8de-0e00-40d6-a42e-e2adca83be64">
+     <remarks />
+    </column>
+    <column id="COL57" populated="true" UUID="0d3175cd-aa61-49e5-a486-d9fc5891e985" autoIncrement="false" autoIncrementSequenceName="tweets_text_seq" defaultValue="" name="text" nullable="1" physicalName="text" precision="0" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="12" userDefinedTypeUUID="831ac2d4-0e65-47ec-a0b7-62b7f6b8760a">
+     <remarks />
+    </column>
+    <column id="COL58" populated="true" UUID="6f6be4d8-7306-4a91-8e71-d81502b7fb20" autoIncrement="false" autoIncrementSequenceName="tweets_source_seq" defaultValue="" name="source" nullable="1" physicalName="source" precision="0" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="12" userDefinedTypeUUID="831ac2d4-0e65-47ec-a0b7-62b7f6b8760a">
+     <remarks />
+    </column>
+    <column id="COL59" populated="true" UUID="3534afcf-576d-430f-ab89-9ff441ef1339" autoIncrement="false" autoIncrementSequenceName="tweets_truncated_seq" defaultValue="" name="truncated" nullable="0" physicalName="truncated" precision="0" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="16" userDefinedTypeUUID="a26374aa-3026-4bb8-b564-eb2e186dfa5d">
+     <remarks />
+    </column>
+    <column id="COL60" populated="true" UUID="8b5368fa-7636-420c-8b56-694725f260c6" autoIncrement="false" autoIncrementSequenceName="tweets_in_reply_to_status_id_seq" defaultValue="" name="in_reply_to_status_id" nullable="1" physicalName="in_reply_to_status_id" precision="0" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="-5" userDefinedTypeUUID="433cc8af-284d-4abb-8ef7-08ebcb34dbf1">
+     <remarks />
+    </column>
+    <column id="COL61" populated="true" UUID="8096409b-1578-4e9b-9e1e-fc8bd78beed7" autoIncrement="false" autoIncrementSequenceName="tweets_in_reply_to_user_id_seq" defaultValue="" name="in_reply_to_user_id" nullable="1" physicalName="in_reply_to_user_id" precision="0" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="-5" userDefinedTypeUUID="433cc8af-284d-4abb-8ef7-08ebcb34dbf1">
+     <remarks />
+    </column>
+    <column id="COL62" populated="true" UUID="5502e179-3845-478d-b071-6a78100159bc" autoIncrement="false" autoIncrementSequenceName="tweets_in_reply_to_screen_name_seq" defaultValue="" name="in_reply_to_screen_name" nullable="1" physicalName="in_reply_to_screen_name" precision="0" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="12" userDefinedTypeUUID="831ac2d4-0e65-47ec-a0b7-62b7f6b8760a">
+     <remarks />
+    </column>
+    <column id="COL63" populated="true" UUID="97af7689-6a96-46bd-a001-a6774a4393cd" autoIncrement="false" autoIncrementSequenceName="tweets_coordinates_seq" defaultValue="" name="coordinates" nullable="0" physicalName="coordinates" precision="0" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="16" userDefinedTypeUUID="a26374aa-3026-4bb8-b564-eb2e186dfa5d">
+     <remarks />
+    </column>
+    <column id="COL64" populated="true" UUID="b7b25ca9-3c6b-4db5-a6f5-fbb3b347648f" autoIncrement="false" autoIncrementSequenceName="tweets_latitude_seq" defaultValue="" name="latitude" nullable="1" physicalName="latitude" precision="0" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="6" userDefinedTypeUUID="7e55bcd0-7606-4153-b749-9c397f12c4d8">
+     <remarks />
+    </column>
+    <column id="COL65" populated="true" UUID="1c53c788-495a-421b-9389-cf6f9372290a" autoIncrement="false" autoIncrementSequenceName="tweets_longitude_seq" defaultValue="" name="longitude" nullable="1" physicalName="longitude" precision="0" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="6" userDefinedTypeUUID="7e55bcd0-7606-4153-b749-9c397f12c4d8">
+     <remarks />
+    </column>
+    <column id="COL66" populated="true" UUID="ed96a921-8a0c-4873-9c79-2834261a9424" autoIncrement="false" autoIncrementSequenceName="tweets_mention_seq" defaultValue="" name="mention" nullable="0" physicalName="mention" precision="0" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="16" userDefinedTypeUUID="a26374aa-3026-4bb8-b564-eb2e186dfa5d">
+     <remarks />
+    </column>
+    <column id="COL67" populated="true" UUID="d793e09d-d3e6-4a64-9fe2-edddc0cdd207" autoIncrement="false" autoIncrementSequenceName="tweets_user_mentios_seq" defaultValue="" name="user_mentions" nullable="1" physicalName="user_mentions" precision="0" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="12" userDefinedTypeUUID="831ac2d4-0e65-47ec-a0b7-62b7f6b8760a">
+     <remarks />
+    </column>
+    <column id="COL68" populated="true" UUID="a8126fcd-5397-4f39-a3a1-fa4369b13884" autoIncrement="false" autoIncrementSequenceName="tweets_hashtag_seq" defaultValue="" name="hashtag" nullable="0" physicalName="hashtag" precision="0" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="16" userDefinedTypeUUID="a26374aa-3026-4bb8-b564-eb2e186dfa5d">
+     <remarks />
+    </column>
+    <column id="COL69" populated="true" UUID="1be7cc1f-8a69-4dc7-ba62-9e200a753cb8" autoIncrement="false" autoIncrementSequenceName="tweets_hashtags_seq" defaultValue="" name="hashtags" nullable="1" physicalName="hashtags" precision="0" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="12" userDefinedTypeUUID="831ac2d4-0e65-47ec-a0b7-62b7f6b8760a">
+     <remarks />
+    </column>
+    <column id="COL70" populated="true" UUID="e23f6133-2ecd-4f32-9d4a-9b992e7b7fcd" autoIncrement="false" autoIncrementSequenceName="tweets_favorited_seq" defaultValue="" name="favorited" nullable="0" physicalName="favorited" precision="0" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="16" userDefinedTypeUUID="a26374aa-3026-4bb8-b564-eb2e186dfa5d">
+     <remarks />
+    </column>
+    <column id="COL71" populated="true" UUID="cbb1d2e2-f0fa-42d8-a254-c8c36c754edd" autoIncrement="false" autoIncrementSequenceName="tweets_retweeted_seq" defaultValue="" name="retweeted" nullable="0" physicalName="retweeted" precision="0" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="16" userDefinedTypeUUID="a26374aa-3026-4bb8-b564-eb2e186dfa5d">
+     <remarks />
+    </column>
+    <column id="COL72" populated="true" UUID="0a5a93b7-96a1-455d-9d4d-b6cbab2b7040" autoIncrement="false" autoIncrementSequenceName="tweets_rt_seq" defaultValue="" name="rt" nullable="0" physicalName="rt" precision="0" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="16" userDefinedTypeUUID="a26374aa-3026-4bb8-b564-eb2e186dfa5d">
+     <remarks />
+    </column>
+    <column id="COL73" populated="true" UUID="f8d3286f-48db-4cb3-92fb-e616b0170489" autoIncrement="false" autoIncrementSequenceName="tweets_rt_tweet_id_seq" defaultValue="" name="rt_tweet_id" nullable="1" physicalName="rt_tweet_id" precision="0" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="-5" userDefinedTypeUUID="433cc8af-284d-4abb-8ef7-08ebcb34dbf1">
+     <remarks />
+    </column>
+    <column id="COL74" populated="true" UUID="a759774c-549f-4eac-9f8e-27bdb8be39b9" autoIncrement="false" autoIncrementSequenceName="places_tplace_id_seq_1_1" defaultValue="" name="tplace_id" nullable="0" physicalName="tplace_id" precision="0" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="12" userDefinedTypeUUID="831ac2d4-0e65-47ec-a0b7-62b7f6b8760a">
+     <remarks />
+    </column>
+    <column id="COL75" populated="true" UUID="754cea38-a2d9-4bda-88c2-2fac48ad07ec" autoIncrement="false" autoIncrementSequenceName="tweets_lang_seq" defaultValue="" name="lang" nullable="1" physicalName="lang" precision="0" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="12" userDefinedTypeUUID="831ac2d4-0e65-47ec-a0b7-62b7f6b8760a">
+     <remarks />
+    </column>
+    </folder>
+    <folder id="FOLTAB513" populated="true" name="Exported Keys" physicalName="Exported Keys" type="3">
+    </folder>
+    <folder id="FOLTAB512" populated="true" name="Imported Keys" physicalName="Imported Keys" type="2">
+    </folder>
+    <folder id="FOLTAB514" populated="true" name="Indices" physicalName="Indices" type="4">
+    <index id="IDX76" populated="true" UUID="6bb9760e-1d8a-46a0-8b76-550e69f357d2" clustered="false" name="t" physicalName="t" primaryKeyIndex="true" unique="false">
+     <index-column id="IDC77" populated="true" UUID="e2c3c9a6-5cbd-4822-ace7-0e208ed05b70" ascendingOrDescending="UNSPECIFIED" column-ref="COL52" name="tweet_id" physicalName="tweet_id" />
+    </index>
+   </folder>
+  </table>
+  <table id="TAB78" populated="true" UUID="04bab2ab-85c1-4833-9252-6cc5c700380f" name="searchs" objectType="TABLE" physicalName="searchs">
+   <remarks />
+   <folder id="FOLTAB781" populated="true" name="Columns" physicalName="Columns" type="1">
+    <column id="COL79" populated="true" UUID="24fca4ac-63fb-4c7f-a4fe-08df904cc083" autoIncrement="true" autoIncrementSequenceName="searchs_search_id_seq_1_1_1_1" defaultValue="" name="search_id" nullable="0" physicalName="search_id" precision="0" primaryKeySeq="0" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="4" userDefinedTypeUUID="63b011c7-c81f-4c75-8271-632b3c87f727">
+     <remarks />
+    </column>
+    <column id="COL80" populated="true" UUID="51cade8d-e634-42b5-ba63-dfe4a7439e79" autoIncrement="false" autoIncrementSequenceName="searchs_date_seq" defaultValue="" name="search_date" nullable="0" physicalName="date" precision="0" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="93" userDefinedTypeUUID="6497d8de-0e00-40d6-a42e-e2adca83be64">
+     <remarks />
+    </column>
+    </folder>
+    <folder id="FOLTAB783" populated="true" name="Exported Keys" physicalName="Exported Keys" type="3">
+    </folder>
+    <folder id="FOLTAB782" populated="true" name="Imported Keys" physicalName="Imported Keys" type="2">
+    </folder>
+    <folder id="FOLTAB784" populated="true" name="Indices" physicalName="Indices" type="4">
+    <index id="IDX81" populated="true" UUID="048a49d5-f7cb-4d05-bd22-803c590ace01" clustered="false" name="index_search_pk" physicalName="index_search_pk" primaryKeyIndex="true" unique="false">
+     <index-column id="IDC82" populated="true" UUID="5db9385e-6d77-4e9c-9234-d970254ed69c" ascendingOrDescending="UNSPECIFIED" column-ref="COL79" name="search_id" physicalName="search_id" />
+    </index>
+   </folder>
+  </table>
+  <table id="TAB83" populated="true" UUID="c2a60a37-4dea-42ec-b2f9-fea67c360223" name="followers" objectType="TABLE" physicalName="followers">
+   <remarks />
+   <folder id="FOLTAB831" populated="true" name="Columns" physicalName="Columns" type="1">
+    <column id="COL84" populated="true" UUID="e7a7bd87-1aeb-4105-a161-b4936b509baf" autoIncrement="true" autoIncrementSequenceName="followers_fo_id_seq" defaultValue="" name="fo_id" nullable="0" physicalName="fo_id" precision="0" primaryKeySeq="0" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="4" userDefinedTypeUUID="63b011c7-c81f-4c75-8271-632b3c87f727">
+     <remarks />
+    </column>
+    <column id="COL85" populated="true" UUID="136a484f-e6fd-4db8-8723-1beadab56514" autoIncrement="false" autoIncrementSequenceName="profiles_user_id_seq_1_1_1_1" defaultValue="" name="user_id" nullable="0" physicalName="user_id" precision="0" primaryKeySeq="1" referenceCount="1" scale="0" source-column-ref="COL8" sourceDataTypeName="UserDefinedSQLType" type="-5" userDefinedTypeUUID="433cc8af-284d-4abb-8ef7-08ebcb34dbf1">
+     <remarks />
+    </column>
+    <column id="COL86" populated="true" UUID="4164c68a-2334-4d8a-905c-20bccee63176" autoIncrement="false" autoIncrementSequenceName="searchs_search_id_seq_1_1_1_1_1" defaultValue="" name="search_id" nullable="0" physicalName="search_id" precision="0" primaryKeySeq="2" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="4" userDefinedTypeUUID="63b011c7-c81f-4c75-8271-632b3c87f727">
+     <remarks />
+    </column>
+    <column id="COL87" populated="true" UUID="a05e5341-c864-4ce3-924d-c8f42fd675cd" autoIncrement="false" autoIncrementSequenceName="followers_follower_id_seq" defaultValue="" name="follower_id" nullable="0" physicalName="follower_id" precision="0" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="-5" userDefinedTypeUUID="433cc8af-284d-4abb-8ef7-08ebcb34dbf1">
+     <remarks />
+    </column>
+    </folder>
+    <folder id="FOLTAB833" populated="true" name="Exported Keys" physicalName="Exported Keys" type="3">
+    </folder>
+    <folder id="FOLTAB832" populated="true" name="Imported Keys" physicalName="Imported Keys" type="2">
+    </folder>
+    <folder id="FOLTAB834" populated="true" name="Indices" physicalName="Indices" type="4">
+    <index id="IDX88" populated="true" UUID="6f4c0cca-bea4-45cd-9f43-ca8996433335" clustered="false" name="followers_pk" physicalName="followers_pk" primaryKeyIndex="true" unique="false">
+     <index-column id="IDC89" populated="true" UUID="261fb5d1-c732-41cc-9c3c-89d4f2550a3e" ascendingOrDescending="UNSPECIFIED" column-ref="COL84" name="fo_id" physicalName="fo_id" />
+     <index-column id="IDC90" populated="true" UUID="38e01728-4af3-483c-8f5d-e13e93ee4991" ascendingOrDescending="UNSPECIFIED" column-ref="COL85" name="user_id" physicalName="user_id" />
+     <index-column id="IDC91" populated="true" UUID="c434d586-d72d-48ad-bd7e-49f50ad791f2" ascendingOrDescending="UNSPECIFIED" column-ref="COL86" name="search_id" physicalName="search_id" />
+    </index>
+   </folder>
+  </table>
+  <table id="TAB92" populated="true" UUID="052ecbc2-09f4-4a15-9ce1-7e6c45b5c43e" name="places" objectType="TABLE" physicalName="places">
+   <remarks />
+   <folder id="FOLTAB921" populated="true" name="Columns" physicalName="Columns" type="1">
+    <column id="COL93" populated="true" UUID="d9dd39e4-422b-4776-9347-7eb640a0c8b6" autoIncrement="false" autoIncrementSequenceName="places_place_id_seq_1_1" defaultValue="" name="place_id" nullable="0" physicalName="place_id" precision="0" primaryKeySeq="0" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="12" userDefinedTypeUUID="831ac2d4-0e65-47ec-a0b7-62b7f6b8760a">
+     <remarks />
+    </column>
+    <column id="COL94" populated="true" UUID="5ceb6add-4830-4fc9-b1fd-d6372c8afd5d" autoIncrement="false" autoIncrementSequenceName="places_place_type_seq" defaultValue="" name="place_type" nullable="0" physicalName="place_type" precision="0" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="12" userDefinedTypeUUID="831ac2d4-0e65-47ec-a0b7-62b7f6b8760a">
+     <remarks />
+    </column>
+    <column id="COL95" populated="true" UUID="08560668-ec0f-499d-8e70-8929bb6caeb4" autoIncrement="false" autoIncrementSequenceName="places_name_seq" defaultValue="" name="name" nullable="0" physicalName="name" precision="0" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="12" userDefinedTypeUUID="831ac2d4-0e65-47ec-a0b7-62b7f6b8760a">
+     <remarks />
+    </column>
+    <column id="COL96" populated="true" UUID="03705069-380a-4218-9d4f-8b26ba5d4d6d" autoIncrement="false" autoIncrementSequenceName="places_full_name_seq" defaultValue="" name="full_name" nullable="0" physicalName="full_name" precision="0" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="12" userDefinedTypeUUID="831ac2d4-0e65-47ec-a0b7-62b7f6b8760a">
+     <remarks />
+    </column>
+    <column id="COL97" populated="true" UUID="6776d78a-03cd-4800-b8e8-8e61ff841295" autoIncrement="false" autoIncrementSequenceName="places_country_seq" defaultValue="" name="country" nullable="0" physicalName="country" precision="0" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="12" userDefinedTypeUUID="831ac2d4-0e65-47ec-a0b7-62b7f6b8760a">
+     <remarks />
+    </column>
+    <column id="COL98" populated="true" UUID="5f80ccb1-8212-434f-b1af-a72f2b940b8c" autoIncrement="false" autoIncrementSequenceName="places_country_code_seq" defaultValue="" name="country_code" nullable="0" physicalName="country_code" precision="0" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="12" userDefinedTypeUUID="831ac2d4-0e65-47ec-a0b7-62b7f6b8760a">
+     <remarks />
+    </column>
+    <column id="COL99" populated="true" UUID="e7bb7616-36fe-47b6-a8cd-e77e04c29f27" autoIncrement="false" autoIncrementSequenceName="places_url_seq" defaultValue="" name="url" nullable="0" physicalName="url" precision="0" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="12" userDefinedTypeUUID="831ac2d4-0e65-47ec-a0b7-62b7f6b8760a">
+     <remarks />
+    </column>
+    <column id="COL100" populated="true" UUID="29779225-7eaf-48d3-bad3-8cd1d7b8823b" autoIncrement="false" autoIncrementSequenceName="places_coordinates_seq" defaultValue="" name="coordinates" nullable="0" physicalName="coordinates" precision="0" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="12" userDefinedTypeUUID="831ac2d4-0e65-47ec-a0b7-62b7f6b8760a">
+     <remarks />
+    </column>
+    </folder>
+    <folder id="FOLTAB923" populated="true" name="Exported Keys" physicalName="Exported Keys" type="3">
+    </folder>
+    <folder id="FOLTAB922" populated="true" name="Imported Keys" physicalName="Imported Keys" type="2">
+    </folder>
+    <folder id="FOLTAB924" populated="true" name="Indices" physicalName="Indices" type="4">
+    <index id="IDX101" populated="true" UUID="78033b78-1ad4-410c-aade-002664c8915f" clustered="false" name="place_id" physicalName="place_id" primaryKeyIndex="true" unique="false">
+     <index-column id="IDC102" populated="true" UUID="4830dd1a-c444-40bf-a704-f601ca933478" ascendingOrDescending="UNSPECIFIED" column-ref="COL93" name="place_id" physicalName="place_id" />
+    </index>
+   </folder>
+  </table>
+  <table id="TAB103" populated="true" UUID="b25e58ea-f940-45fc-be45-ba6f22429a17" name="mentions" objectType="TABLE" physicalName="mentions">
+   <remarks />
+   <folder id="FOLTAB1031" populated="true" name="Columns" physicalName="Columns" type="1">
+    <column id="COL104" populated="true" UUID="e6afd6c2-7f6b-47fe-b626-758387400b3e" autoIncrement="true" autoIncrementSequenceName="mentions_mention_id_seq" defaultValue="" name="mention_id" nullable="0" physicalName="mention_id" precision="0" primaryKeySeq="0" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="4" userDefinedTypeUUID="63b011c7-c81f-4c75-8271-632b3c87f727">
+     <remarks />
+    </column>
+    <column id="COL105" populated="true" UUID="01c24bf4-4039-4678-9d7b-f0288bcf0a2c" autoIncrement="false" autoIncrementSequenceName="tweets_mtweet_id_seq_2" defaultValue="" name="mtweet_id" nullable="0" physicalName="mtweet_id" precision="0" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="-5" userDefinedTypeUUID="433cc8af-284d-4abb-8ef7-08ebcb34dbf1">
+     <remarks />
+    </column>
+    <column id="COL106" populated="true" UUID="968ebb6c-addc-4444-bad9-65d76c1dba2a" autoIncrement="false" autoIncrementSequenceName="profiles_user_mention_id_seq_2_1" defaultValue="" name="user_mention_id" nullable="0" physicalName="user_mention_id" precision="0" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="-5" userDefinedTypeUUID="433cc8af-284d-4abb-8ef7-08ebcb34dbf1">
+     <remarks />
+    </column>
+    </folder>
+    <folder id="FOLTAB1033" populated="true" name="Exported Keys" physicalName="Exported Keys" type="3">
+    </folder>
+    <folder id="FOLTAB1032" populated="true" name="Imported Keys" physicalName="Imported Keys" type="2">
+    </folder>
+    <folder id="FOLTAB1034" populated="true" name="Indices" physicalName="Indices" type="4">
+    <index id="IDX107" populated="true" UUID="3d98b31e-95ab-4465-818b-0e50f16e07f2" clustered="false" name="mentions_pk" physicalName="mentions_pk" primaryKeyIndex="true" unique="false">
+     <index-column id="IDC108" populated="true" UUID="627aec17-d104-4fb8-a29f-e7e7358ddd94" ascendingOrDescending="UNSPECIFIED" column-ref="COL104" name="mention_id" physicalName="mention_id" />
+    </index>
+   </folder>
+  </table>
+  <table id="TAB109" populated="true" UUID="8f48fa41-af0f-4459-a477-a221407e144f" name="tweetsHashtags" objectType="TABLE" physicalName="tweetsHashtags">
+   <remarks />
+   <folder id="FOLTAB1091" populated="true" name="Columns" physicalName="Columns" type="1">
+    <column id="COL110" populated="true" UUID="58cddbb8-fccc-4345-8023-e8f9539db6b0" autoIncrement="false" autoIncrementSequenceName="tweetsHashtags_thtweet_id_seq" defaultValue="" name="thtweet_id" nullable="0" physicalName="thtweet_id" precision="0" primaryKeySeq="0" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="-5" userDefinedTypeUUID="433cc8af-284d-4abb-8ef7-08ebcb34dbf1">
+     <remarks />
+    </column>
+    <column id="COL111" populated="true" UUID="3dce8f81-1f84-459e-bebf-e822af343fc6" autoIncrement="false" autoIncrementSequenceName="tweetsHashtags_thhashtag_id_seq" defaultValue="" name="thhashtag_id" nullable="0" physicalName="thhashtag_id" precision="0" primaryKeySeq="1" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="4" userDefinedTypeUUID="63b011c7-c81f-4c75-8271-632b3c87f727">
+     <remarks />
+    </column>
+    </folder>
+    <folder id="FOLTAB1093" populated="true" name="Exported Keys" physicalName="Exported Keys" type="3">
+    </folder>
+    <folder id="FOLTAB1092" populated="true" name="Imported Keys" physicalName="Imported Keys" type="2">
+    </folder>
+    <folder id="FOLTAB1094" populated="true" name="Indices" physicalName="Indices" type="4">
+    <index id="IDX112" populated="true" UUID="0ef8d22d-918c-42cf-94db-f4b0250ccd27" clustered="false" name="tweetsHashtags_pk" physicalName="tweetshashtags_pk" primaryKeyIndex="true" unique="false">
+     <index-column id="IDC113" populated="true" UUID="dadff3e0-c5f2-4c75-9aa1-c6118f25c13a" ascendingOrDescending="UNSPECIFIED" column-ref="COL110" name="thtweet_id" physicalName="thtweet_id" />
+     <index-column id="IDC114" populated="true" UUID="9ba9a124-aea6-4c72-81e5-0c19e2b3e73c" ascendingOrDescending="UNSPECIFIED" column-ref="COL111" name="thhashtag_id" physicalName="thhashtag_id" />
+    </index>
+   </folder>
+  </table>
+  <table id="TAB115" populated="true" UUID="b965a09d-efd2-423b-96a3-d95e76e86bc7" name="hashtags" objectType="TABLE" physicalName="hashtags">
+   <remarks />
+   <folder id="FOLTAB1151" populated="true" name="Columns" physicalName="Columns" type="1">
+    <column id="COL116" populated="true" UUID="3b50b50a-fae5-4ba9-b546-546efdcfab3e" autoIncrement="true" autoIncrementSequenceName="hashtags_hashtag_id_seq" defaultValue="" name="hashtag_id" nullable="0" physicalName="hashtag_id" precision="0" primaryKeySeq="0" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="4" userDefinedTypeUUID="63b011c7-c81f-4c75-8271-632b3c87f727">
+     <remarks />
+    </column>
+    <column id="COL117" populated="true" UUID="2ec6d1ec-8e94-4c5c-8e07-3b0ef0987226" autoIncrement="false" autoIncrementSequenceName="hashtags_hashtag_seq" defaultValue="" name="hashtag" nullable="0" physicalName="hashtag" precision="0" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="12" userDefinedTypeUUID="831ac2d4-0e65-47ec-a0b7-62b7f6b8760a">
+     <remarks />
+    </column>
+    </folder>
+    <folder id="FOLTAB1153" populated="true" name="Exported Keys" physicalName="Exported Keys" type="3">
+    </folder>
+    <folder id="FOLTAB1152" populated="true" name="Imported Keys" physicalName="Imported Keys" type="2">
+    </folder>
+    <folder id="FOLTAB1154" populated="true" name="Indices" physicalName="Indices" type="4">
+    <index id="IDX118" populated="true" UUID="4fc8e2ea-7aea-425f-9fc8-cd38e451466a" clustered="false" name="hashtags_pk" physicalName="hashtags_pk" primaryKeyIndex="true" unique="false">
+     <index-column id="IDC119" populated="true" UUID="6154c7c3-a851-43e3-892f-bf6a47af6c4f" ascendingOrDescending="UNSPECIFIED" column-ref="COL116" name="hashtag_id" physicalName="hashtag_id" />
+    </index>
+   </folder>
+  </table>
+  <relationships>
+   <relationship id="REL120" populated="true" UUID="c1bb87a7-37bf-4a4b-876e-6f2f29df8a87" deferrability="7" deleteRule="3" fk-table-ref="TAB42" fkCardinality="7" identifying="true" name="profiles_friends_fk" physicalName="profiles_friends_fk" pk-table-ref="TAB7" pkCardinality="2" updateRule="3">
+    <column-mapping id="CMP121" populated="true" UUID="5f09dcdc-f596-424d-9698-715a46b7a73b" fk-column-ref="COL44" name="Column Mapping" physicalName="Column Mapping" pk-column-ref="COL8" />
+    <column-mapping id="CMP122" populated="true" UUID="42ccf159-52ce-4888-b144-b3634421c7bb" fk-column-ref="COL45" name="Column Mapping" physicalName="Column Mapping" pk-column-ref="COL9" />
+   </relationship>
+   <relationship id="REL123" populated="true" UUID="e07082d1-d20d-40ea-a0e1-8ea18b411a4b" deferrability="7" deleteRule="3" fk-table-ref="TAB83" fkCardinality="7" identifying="true" name="profiles_followers_fk" physicalName="profiles_followers_fk" pk-table-ref="TAB7" pkCardinality="2" updateRule="3">
+    <column-mapping id="CMP124" populated="true" UUID="b48f392a-7be3-4a71-81da-7865e5338675" fk-column-ref="COL85" name="Column Mapping" physicalName="Column Mapping" pk-column-ref="COL8" />
+    <column-mapping id="CMP125" populated="true" UUID="388eb44b-2bb3-481e-bf0c-d3767650c64f" fk-column-ref="COL86" name="Column Mapping" physicalName="Column Mapping" pk-column-ref="COL9" />
+   </relationship>
+   <relationship id="REL126" populated="true" UUID="b10f6fa2-b846-43c1-9f9d-0a004c0db6c3" deferrability="7" deleteRule="3" fk-table-ref="TAB51" fkCardinality="7" identifying="true" name="profiles_tweets_fk" physicalName="profiles_tweets_fk" pk-table-ref="TAB7" pkCardinality="2" updateRule="3">
+    <column-mapping id="CMP127" populated="true" UUID="43e0e972-07e4-478c-b027-8536019460de" fk-column-ref="COL55" name="Column Mapping" physicalName="Column Mapping" pk-column-ref="COL8" />
+    <column-mapping id="CMP128" populated="true" UUID="53e2ac5e-2448-4d7c-8286-efa84ba21094" fk-column-ref="COL54" name="Column Mapping" physicalName="Column Mapping" pk-column-ref="COL9" />
+   </relationship>
+   <relationship id="REL129" populated="true" UUID="8247c103-0577-45b4-8231-e102fc3d89bc" deferrability="7" deleteRule="3" fk-table-ref="TAB103" fkCardinality="7" identifying="false" name="tweets_mentions_fk" physicalName="tweets_mentions_fk" pk-table-ref="TAB51" pkCardinality="2" updateRule="3">
+    <column-mapping id="CMP130" populated="true" UUID="d3a7ec42-7eac-499f-b559-0adc9a88f72b" fk-column-ref="COL105" name="Column Mapping" physicalName="Column Mapping" pk-column-ref="COL52" />
+   </relationship>
+   <relationship id="REL131" populated="true" UUID="8abfc9c3-d4ce-4df2-9f74-0007376b6689" deferrability="7" deleteRule="3" fk-table-ref="TAB109" fkCardinality="7" identifying="true" name="tweets_hashtags_fk" physicalName="tweets_hashtags_fk" pk-table-ref="TAB51" pkCardinality="2" updateRule="3">
+    <column-mapping id="CMP132" populated="true" UUID="c826e8c6-73bb-4d95-8c36-e57df511dd5b" fk-column-ref="COL110" name="Column Mapping" physicalName="Column Mapping" pk-column-ref="COL52" />
+   </relationship>
+   <relationship id="REL133" populated="true" UUID="98369a66-4986-491c-b3ab-2a43cef42fe9" deferrability="7" deleteRule="3" fk-table-ref="TAB7" fkCardinality="7" identifying="true" name="searchs_profiles_fk" physicalName="searchs_profiles_fk" pk-table-ref="TAB78" pkCardinality="2" updateRule="3">
+    <column-mapping id="CMP134" populated="true" UUID="06fbaab2-0003-4b23-8fd5-f38b532d6ede" fk-column-ref="COL9" name="Column Mapping" physicalName="Column Mapping" pk-column-ref="COL79" />
+   </relationship>
+   <relationship id="REL135" populated="true" UUID="e1597e06-25e4-41a9-a42b-2464a9f85c80" deferrability="7" deleteRule="3" fk-table-ref="TAB51" fkCardinality="7" identifying="false" name="places_tweets_fk" physicalName="places_tweets_fk" pk-table-ref="TAB92" pkCardinality="3" updateRule="3">
+    <column-mapping id="CMP136" populated="true" UUID="79d28311-df98-49fc-acd2-93a1b8c2c5e5" fk-column-ref="COL74" name="Column Mapping" physicalName="Column Mapping" pk-column-ref="COL93" />
+   </relationship>
+   <relationship id="REL137" populated="true" UUID="eaa2ae57-7776-4749-9af0-59f3984d7a91" deferrability="7" deleteRule="3" fk-table-ref="TAB109" fkCardinality="7" identifying="true" name="hashtags_tweetHashtags_fk" physicalName="hashtags_tweethashtags_fk" pk-table-ref="TAB115" pkCardinality="2" updateRule="3">
+    <column-mapping id="CMP138" populated="true" UUID="63841d1d-1a64-4b49-b38b-6c7c7d91bed2" fk-column-ref="COL111" name="Column Mapping" physicalName="Column Mapping" pk-column-ref="COL116" />
+   </relationship>
+  </relationships>
+ </target-database>
+ <ddl-generator type="ca.sqlpower.architect.ddl.PostgresDDLGenerator" allow-connection="false" target-schema="twitter"> </ddl-generator>
+ <liquibase-settings useSeparateChangeSets="true" author="Wilson Seron" generateId="true" idStart="1" />
+ <create-kettle-job-settings filePath="" jobName="" schemaName="" kettleJoinType="0" savingToFile="true" />
+ <play-pen zoom="1.0" viewportX="0" viewportY="0" relationship-style="rectilinear" names-displayLogicalNames="true" showPrimaryTag="true" showForeignTag="true" showAlternateTag="true" columnVisibility="ALL" relationshipLabelVisibility="true">
+  <table-pane table-ref="TAB7" x="81" y="185" bgColor="0xeeeeee" fgColor="0x000000" rounded="false" dashed="false" />
+  <table-pane table-ref="TAB42" x="426" y="357" bgColor="0xeeeeee" fgColor="0x000000" rounded="false" dashed="false" />
+  <table-pane table-ref="TAB51" x="667" y="231" bgColor="0xeeeeee" fgColor="0x000000" rounded="false" dashed="false" />
+  <table-pane table-ref="TAB78" x="381" y="245" bgColor="0xeeeeee" fgColor="0x000000" rounded="false" dashed="false" />
+  <table-pane table-ref="TAB83" x="428" y="524" bgColor="0xeeeeee" fgColor="0x000000" rounded="false" dashed="false" />
+  <table-pane table-ref="TAB92" x="1026" y="411" bgColor="0xeeeeee" fgColor="0x000000" rounded="false" dashed="false" />
+  <table-pane table-ref="TAB103" x="907" y="72" bgColor="0xeeeeee" fgColor="0x000000" rounded="false" dashed="false" />
+  <table-pane table-ref="TAB109" x="553" y="63" bgColor="0xeeeeee" fgColor="0x000000" rounded="false" dashed="false" />
+  <table-pane table-ref="TAB115" x="304" y="74" bgColor="0xeeeeee" fgColor="0x000000" rounded="false" dashed="false" />
+  <table-link relationship-ref="REL133" pkConnection="0.10344827586206896" fkConnection="1.0" rLineColor="0x4c4c4c" pkLabelText="" fkLabelText="" orientation="20" />
+  <table-link relationship-ref="REL120" pkConnection="0.39211136890951276" fkConnection="0.3368421052631579" rLineColor="0x4c4c4c" pkLabelText="" fkLabelText="" orientation="33" />
+  <table-link relationship-ref="REL123" pkConnection="0.8306264501160093" fkConnection="0.4631578947368421" rLineColor="0x4c4c4c" pkLabelText="" fkLabelText="" orientation="33" />
+  <table-link relationship-ref="REL126" pkConnection="0.9624217118997912" fkConnection="0.8452380952380952" rLineColor="0x000000" pkLabelText="" fkLabelText="" orientation="65" />
+  <table-link relationship-ref="REL129" pkConnection="0.08333333333333333" fkConnection="0.39378238341968913" rLineColor="0x000000" pkLabelText="" fkLabelText="" orientation="72" />
+  <table-link relationship-ref="REL135" pkConnection="0.0" fkConnection="1.0" rLineColor="0x000000" pkLabelText="" fkLabelText="" orientation="18" />
+  <table-link relationship-ref="REL131" pkConnection="0.06349206349206349" fkConnection="0.5774647887323944" rLineColor="0x313739" pkLabelText="" fkLabelText="" orientation="72" />
+  <table-link relationship-ref="REL137" pkConnection="1.0" fkConnection="0.0" rLineColor="0x313739" pkLabelText="" fkLabelText="" orientation="33" />
+ </play-pen>
+ <critic-manager>
+  <critic-grouping platformType="Generic" enabled="true">
+   <critic-settings class="ca.sqlpower.architect.ddl.critic.impl.PrimaryKeyCritic" severity="ERROR" />
+   <critic-settings class="ca.sqlpower.architect.ddl.critic.impl.RelationshipMappingTypeCritic" severity="ERROR" />
+   <critic-settings class="ca.sqlpower.architect.ddl.critic.impl.EmptyRelationshipCritic" severity="ERROR" />
+   <critic-settings class="ca.sqlpower.architect.ddl.critic.impl.AlphaNumericNameCritic" severity="ERROR" />
+   <critic-settings class="ca.sqlpower.architect.ddl.critic.impl.AlphaNumericSequenceNameCritic" severity="ERROR" />
+   <critic-settings class="ca.sqlpower.architect.ddl.critic.impl.SetDefaultOnColumnWithNoDefaultCritic" severity="ERROR" />
+   <critic-settings class="ca.sqlpower.architect.ddl.critic.impl.SetNullOnNonNullableColumnCritic" severity="ERROR" />
+   <critic-settings class="ca.sqlpower.architect.ddl.critic.impl.DuplicateNameCritic" severity="ERROR" />
+  </critic-grouping>
+  <critic-grouping platformType="DB2" enabled="true">
+   <critic-settings class="ca.sqlpower.architect.ddl.critic.impl.DB2UnsupportedFeaturesCritic" severity="ERROR" />
+  </critic-grouping>
+  <critic-grouping platformType="H2" enabled="true">
+   <critic-settings class="ca.sqlpower.architect.ddl.critic.impl.H2UnsupportedFeaturesCritic" severity="ERROR" />
+  </critic-grouping>
+  <critic-grouping platformType="HSQLDB" enabled="true">
+   <critic-settings class="ca.sqlpower.architect.ddl.critic.impl.HSQLDBUnsupportedFeaturesCritic" severity="ERROR" />
+  </critic-grouping>
+  <critic-grouping platformType="MySQL" enabled="true">
+   <critic-settings class="ca.sqlpower.architect.ddl.critic.impl.MySQLCommentCritic" severity="ERROR" />
+   <critic-settings class="ca.sqlpower.architect.ddl.critic.impl.MySQLReservedWordsCritic" severity="ERROR" />
+   <critic-settings class="ca.sqlpower.architect.ddl.critic.impl.MySQLUnsupportedFeaturesCritic" severity="ERROR" />
+  </critic-grouping>
+  <critic-grouping platformType="Oracle" enabled="true">
+   <critic-settings class="ca.sqlpower.architect.ddl.critic.impl.OraclePhysicalNameCritic" severity="ERROR" />
+   <critic-settings class="ca.sqlpower.architect.ddl.critic.impl.OracleReservedWordsCritic" severity="ERROR" />
+   <critic-settings class="ca.sqlpower.architect.ddl.critic.impl.OracleUnsupportedFeaturesCritic" severity="ERROR" />
+  </critic-grouping>
+  <critic-grouping platformType="PostgreSQL" enabled="true">
+   <critic-settings class="ca.sqlpower.architect.ddl.critic.impl.PostgreSQLReservedWordsCritic" severity="ERROR" />
+  </critic-grouping>
+  <critic-grouping platformType="SQL Server" enabled="true">
+   <critic-settings class="ca.sqlpower.architect.ddl.critic.impl.SQLServerUnsupportedFeaturesCritic" severity="ERROR" />
+   <critic-settings class="ca.sqlpower.architect.ddl.critic.impl.SQLServerReservedWordsCritic" severity="ERROR" />
+  </critic-grouping>
+  <critic-grouping platformType="SQL Server 2000" enabled="true">
+   <critic-settings class="ca.sqlpower.architect.ddl.critic.impl.SQLServer2000UnsupportedFeaturesCritic" severity="ERROR" />
+  </critic-grouping>
+  <critic-grouping platformType="SQL Server 2005" enabled="true">
+   <critic-settings class="ca.sqlpower.architect.ddl.critic.impl.SQLServer2005UnsupportedFeaturesCritic" severity="ERROR" />
+  </critic-grouping>
+ </critic-manager>
+ <profiles topNCount="10">
+  </profiles>
+  <olap>
+  </olap>
+  <olap-gui>
+  </olap-gui>
+</architect-project>
