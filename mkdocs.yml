@@ -39,7 +39,7 @@ nav:
   - Method: method.md
   - Results: results.md
   - Usage: usage.md
-  - Code map: api.md
+  - Code reference: api.md
 
 plugins:
   - social
