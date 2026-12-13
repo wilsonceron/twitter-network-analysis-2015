@@ -1,0 +1,41 @@
+#!/usr/bin/env python3
+"""Check staged blobs without disclosing their contents."""
+import re
+import subprocess
+import sys
+
+
+def git(*args):
+    return subprocess.check_output(["git", *args])
+
+
+allowed = {line[2:] for line in git("show", ":.gitignore").decode().splitlines()
+           if line.startswith("!/") and not line.endswith("/")}
+sensitive = re.compile(
+    r"""(?ix)
+    (?:password|passwd|access[_-]?token|consumer[_-]?(?:key|secret)|api[_-]?key)
+    \s*[:=]\s*(?:["'][^"'\s]+["']|[\w+/-]{6,}(?=\s|$))
+    |-----BEGIN[\ A-Z]*PRIVATE\ KEY
+    |github_pat_[A-Za-z0-9]{10,}|gh[pousr]_[\w]{20,}|AKIA[A-Z0-9]{16}
+    |(?<!api\.)(?<!stream\.)(?:twitter\.com|x\.com)/
+    |@(?!SuppressWarnings\b|Override\b)[a-z0-9_]{2,}
+    |\b\d{12,}\b|/hom[e]/[^/]+/|[a-z0-9]{38,}
+    |://[^/\s:]+:[^/\s]+@
+    """
+)
+failed = False
+for entry in git("ls-files", "--stage", "-z").split(b"\0"):
+    if not entry:
+        continue
+    metadata, path = entry.decode().split("\t", 1)
+    mode, oid, stage = metadata.split()
+    if path not in allowed or mode not in ("100644", "100755") or stage != "0":
+        sys.exit("Unapproved path, mode or merge conflict")
+    if int(git("cat-file", "-s", oid)) > 100_000:
+        sys.exit(f"File too large: {path}")
+    data = git("cat-file", "blob", oid).decode()
+    for number, line in enumerate(data.splitlines(), 1):
+        if "\0" in line or sensitive.search(line):
+            print(f"Review staged file {path} at line {number}", file=sys.stderr)
+            failed = True
+sys.exit(int(failed))
